@@ -1,0 +1,23 @@
+{
+ "app": "CuriosityStream",
+ "domain": "curiositystream.com",
+ "page": "https://eddieatadapty.github.io/curiositystream-flow-rebuild/",
+ "flows": [
+  {"channel": "Meta", "ad": "Where did all the documentaries go? From the founder of Discovery Channel, explore your world at the new home for documentaries!", "headline": "The new home for documentaries", "asks": "What are you curious about?", "paywall_opens_on": "Standard Annual, $4.17 a month", "note": "the first minutes of the documentary they picked play before any price"},
+  {"channel": "Meta", "ad": "US Marines, ancient Roman structures, the invention of surgery, the true story of pirates. Curiosity is the home for HISTORY!", "headline": "Curiosity is the home for history", "asks": "Which story do you want first?", "paywall_opens_on": "Standard Annual, under “The Netflix for Nerds!” and your 4.6", "note": "the story they chose plays first: The Invention of Surgery or the IMAX Marines film"},
+  {"channel": "Meta", "ad": "Watch thousands of dinosaur documentaries on Curiosity Stream. What are you curious about?", "headline": "Thousands of dinosaur documentaries", "asks": "Who’s watching tonight?", "paywall_opens_on": "Smart Bundle Annual with Kidstream, $6.67 a month", "note": "Ancient Earth opens with Kids Mode on for a family"}
+ ],
+ "today": {"text": "every install gets five auto-swiping slides, “Create Your Account” with four fields, then “Select your plan”: three cards, no trial", "source": "audit_frames"},
+ "prices": {"yearly": "$49.99", "monthly": "$5.99", "bundle_yearly": "$79.99", "bundle_monthly": "$11.99", "trial": "none", "source": "US App Store In-App Purchases; the recorded paywall shows older prices ($39.99, $4.99)"},
+ "ads_link_to": "curiositystream.com (all 8 active Meta ads, 4 December 2026)",
+ "rebuild": "each Meta ad opens its own first launch: one question, the first minutes of their documentary, a paywall that names it with one plan selected, the account last",
+ "ideas": [
+  {"n": 1, "title": "Ask what they’re curious about, open on it", "screen": "One question", "outcome": "CR +10–20%"},
+  {"n": 2, "title": "Play the first minutes before the price", "screen": "First win", "outcome": "CR +10–20%"},
+  {"n": 3, "title": "Ask for the account after the plan, two fields", "screen": "Account", "outcome": "CR +5–15%"},
+  {"n": 4, "title": "One plan selected, the year’s saving spelled out", "screen": "Paywall", "outcome": "CR +5–10% · ARPU +5–10%"},
+  {"n": 5, "title": "Put your 4.6 and your fans’ words by the plans", "screen": "Paywall", "outcome": "CR +5–10%"}
+ ],
+ "outcome": {"purchases": "+10–20%", "arpu": "+5–10%"},
+ "languages": ["en", "de"]
+}
